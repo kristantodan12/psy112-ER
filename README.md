@@ -20,3 +20,20 @@ jb build .
 ```
 
 This will create the html files in the `_build/` folder. The book can then be used by opening the `_build/html/index.html` file in a browser.
+
+## Running the notebooks
+
+All analyses run in Python; R is not required. Analyses for which the course used to call R packages (`lavaan`, `EffectLiteR`, `MatchIt`, `meta`) are provided by the small helper package `psy112` in this repository. `pip install -r requirements.txt` installs it together with the other dependencies. To add it to an existing environment without cloning the repository, run:
+
+```
+pip install git+https://github.com/kristantodan12/psy112-ER
+```
+
+| Function | Purpose | R counterpart |
+| --- | --- | --- |
+| `sem()`, `cfa()`, `growth()` | Structural equation models written in lavaan syntax | `lavaan` |
+| `effect_lite()` | Average and conditional treatment effects | `EffectLiteR` |
+| `matchit()` | Propensity score matching | `MatchIt` |
+| `metacont()` | Meta-analysis of (standardised) mean differences | `meta` |
+
+Multi-level models use `statsmodels` (`mixedlm`). The helper functions are tested against results from R: `pip install pytest` and run `pytest tests`.

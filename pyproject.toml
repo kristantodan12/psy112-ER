@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psy112"
+version = "0.1.0"
+description = "Helper functions for the PSY112 Evaluation Research notebooks (SEM, treatment effects, matching, meta-analysis)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "statsmodels",
+    "matplotlib",
+]
+
+[tool.setuptools]
+packages = ["psy112"]

@@ -1,6 +1,8 @@
 # Python
 *.pyc
 __pycache__/
+*.egg-info/
+.pytest_cache/
 
 # Jupyter Book / MyST build artefacts
 _build/
