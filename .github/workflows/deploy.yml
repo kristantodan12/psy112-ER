@@ -39,7 +39,7 @@ jobs:
       # This book executes nothing: every notebook carries `execute: {skip: true}`
       # and no markdown page has an executable {code-cell}, so the build is a pure
       # render of the stored outputs. Installing the scientific stack here would
-      # only slow CI down -- and rpy2 cannot even be built without R on the runner.
+      # only slow CI down.
       # The full environment students need in order to *run* the notebooks lives
       # in requirements.txt.
       - name: Install Jupyter Book

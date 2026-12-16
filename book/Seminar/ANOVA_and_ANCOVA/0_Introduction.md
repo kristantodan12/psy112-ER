@@ -39,6 +39,11 @@ You will need to install just a few additional packages for this course, which p
     ```
     Press Enter and wait for the packages and their dependencies to download and install.
 
+    From the session on multi-level and change score models onwards, the notebooks also use the small course package `psy112` (structural equation models, treatment effects, propensity score matching and meta-analysis in Python, so that R is not needed). Install it with:
+    ```bash
+    pip install git+https://github.com/kristantodan12/psy112-ER
+    ```
+
 4.  **Verify (Optional):**
     You can quickly check if a key package like `pingouin` is installed:
     * Start Python by typing `python` in your activated terminal.

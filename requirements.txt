@@ -15,10 +15,10 @@ statsmodels
 pingouin
 semopy
 
-# Bridge to the R packages used in some sessions (EffectLiteR, metafor, ...).
-# Needs a working R installation on your machine; on Python versions without a
-# prebuilt wheel, pip compiles it and R must be on the PATH.
-rpy2
+# Course helper package in this repository (psy112/): structural equation
+# models with lavaan syntax, EffectLiteR-style treatment effects, propensity
+# score matching and meta-analysis in plain Python. No R installation needed.
+-e .
 
 # Interactive teaching widgets
 jupyterquiz
